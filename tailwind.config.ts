@@ -13,6 +13,14 @@ const config: Config = {
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
       },
+      colors: {
+        nitesh: '#C3EBFA',
+        niteshLight: '#EDF9FD',
+        niteshPurple: '#CFCEFF',
+        niteshPurpleLight: '#F1F0FF',
+        niteshYellow: '#FAE27C',
+        niteshYellowLight: '#FEFCE8',
+      }
     },
   },
   plugins: [],
